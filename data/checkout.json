@@ -1,0 +1,29 @@
+{
+  "completos": [
+    {"id": "cliente_1", "nombre": "Pamela", "apellido": "Calafate", "codigo_postal": "7000"},
+    {"id": "cliente_2", "nombre": "Juan", "apellido": "Perez", "codigo_postal": "1900"}
+  ],
+  "incompletos": [
+    {
+      "id": "sin_nombre",
+      "nombre": "",
+      "apellido": "Calafate",
+      "codigo_postal": "7000",
+      "mensaje": "First Name is required"
+    },
+    {
+      "id": "sin_apellido",
+      "nombre": "Pamela",
+      "apellido": "",
+      "codigo_postal": "7000",
+      "mensaje": "Last Name is required"
+    },
+    {
+      "id": "sin_codigo_postal",
+      "nombre": "Pamela",
+      "apellido": "Calafate",
+      "codigo_postal": "",
+      "mensaje": "Postal Code is required"
+    }
+  ]
+}
